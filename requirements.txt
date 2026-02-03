@@ -1,0 +1,35 @@
+# LangChain (latest stable)
+langchain>=1.0
+langchain-community
+langchain-experimental
+langchain-text-splitters
+langchain-core
+langchain-huggingface
+langchain-chroma
+
+# Vector store and embeddings
+chromadb
+sentence-transformers
+
+# Document loading
+pypdf
+
+# Token-based chunking
+tiktoken
+
+# Evaluation
+ragas
+datasets
+
+# LLM (choose one or both)
+ollama
+openai
+
+# Optional: for .env loading
+python-dotenv>=1.0.0
+
+#
+fastapi
+python-multipart
+pymongo
+langchain-mongodb

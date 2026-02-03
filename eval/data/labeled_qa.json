@@ -1,0 +1,7 @@
+[
+  {
+    "question": "What is the main topic of this document?",
+    "ground_truth": "Replace with a short expected answer from your docs.",
+    "relevant_text": "Replace with a substring that should appear in a retrieved chunk."
+  }
+]

@@ -1,0 +1,29 @@
+# Data and DBs
+data/chroma_db/
+data/chunks.db
+*.db
+
+# Env
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Eval outputs (optional)
+eval/results/
+*.log
+
